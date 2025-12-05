@@ -12,7 +12,7 @@ SDL_GPUDevice* device;
 //Main Function Override
 SDL_AppResult SDL_AppInit(void **appstate, int argc, char** argv)
 {
-    window = SDL_CreateWindow("I love cum", 960, 540, SDL_WINDOW_RESIZABLE);
+    window = SDL_CreateWindow("Window", 960, 540, SDL_WINDOW_RESIZABLE);
 
     device = SDL_CreateGPUDevice(SDL_GPU_SHADERFORMAT_SPIRV, false, NULL);
     SDL_ClaimWindowForGPUDevice(device, window);
